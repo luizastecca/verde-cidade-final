@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-bt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Novo Plantio</title>
+</head>
+<body>
+    <header>
+              <!-- Logo do site -->
+    <img src="logohorta.png" alt="imagem de logo" class="logo" />
+
+    <!-- Navegação principal -->
+    <nav class="page-nav">
+        <ul>
+            <li><a href="painelControle.html">PAINEL GERAL</a></li>
+            <li><a href="novoPlantio.html">NOVO PLANTIO</a></li>
+            <li><a href="mapaHortas.html">MAPA</a></li>
+        </ul>
+    </nav>
+    </header>
+    <main>
+         <section class="barra">
+                <div class="barra">
+                    <h2>NOVO PLANTIO</h2>
+                </div>
+            </section>
+          <div class="formulario" id="form">
+         <h3>CULTURA</h3>
+            <input type="text" id="cultura" placeholder="Digite a cultura">
+
+             <h3>ÁREA DO CANTEIRO</h3>
+            <input type="text" id="area" placeholder="Digite a área">
+
+            <h3>QUANTIDADE</h3>
+            <input type="number" id="quantidade" placeholder="Digite a quantidade">
+
+            <h3>DATA DE PLANTIO</h3>
+            <input type="date" id="data" placeholder="Digite a data">
+
+            <button onclick="salvarProduto()">CONFIRMAR PLANTIO</button>
+        </div>
+    </main>
+    </main>
+    <footer>
+
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

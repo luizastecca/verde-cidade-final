@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #D3F6E4; 
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.container-login {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#login-box {
+    background-color: #92C095; 
+    padding: 40px;
+    width: 400px;
+    text-align: center;
+    border-radius: 4px; 
+}
+
+h2 {
+    margin-bottom: 30px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 5px;
+    background-color: #D9D9D9;
+    border-radius: 10px; 
+    box-shadow: inset 0px 2px 4px rgba(0,0,0,0.1);
+}
+
+.btn-entrar, .btn-gerenciar, button {
+    background-color: #00FF37;
+    color: #000;
+    font-weight: bold;
+    width: 120px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.botoes-rodape {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.btn-tipo {
+    background-color: #111;
+    color: #fff;
+    flex: 1;
+    padding: 10px;
+    font-size: 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+main {
+    text-align: center;
+}
+
+h1{
+    padding: 2%;
+}
+
+header {
+    width: 100%;
+    background: #2E6823;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+}
+
+.logo {
+    width: 120px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100vh;
+    
+
+}
+
+/* Menu principal */
+.page-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+/* Links do menu */
+.page-nav a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #fff;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+    .page-nav a:hover {
+        color: #000;
+    }
+
+#form {
+    width: 50%;
+    margin: 20px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 6px;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+    text-align: left;
+}
+
+label {
+    font-weight: bold;
+}
+
+/* Campos do formulário */
+input, select, textarea {
+    background-color: #D9D9D9;
+    width: 100%;
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+.barra{
+    background-color: #6B9821;
+    padding: 10px;
+    color: #fff;
+}
+#login {
+    background-color: #8fc58f;
+    gap: 20px;
+}
+.div.card-plantio {
+    background-color: #fff;
+    border: 20px;
+    border-color: #000;
+    border-radius: 20px;
+}
+
+.card-plantio {
+    display: flex;
+    align-items: stretch;
+    height: 80px;
+    background-color: #fff; 
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden;
+}
+
+.card-plantio p {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.card-plantio p:nth-child(1) {
+    background-color: #FFF59D;
+    flex: 1.5; /* Um pouco mais larga */
+    border: 2px solid #4FC3F7; /* Borda azul da imagem */
+    text-transform: uppercase;
+}
