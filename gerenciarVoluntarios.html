@@ -15,39 +15,36 @@
     <nav class="page-nav">
         <ul>
             <li><a href="painelControlecord.html">PAINEL GERAL</a></li>
-            <li><a href="gerenciarVoluntarios.html">NOVO PLANTIO</a></li>
+            <li><a href="gerenciarVoluntarios.html">GERENCIAR VOLUNTÁRIOS</a></li>
             <li><a href="mapaHortascord.html">MAPA</a></li>
         </ul>
     </nav>
     </header>
     <main>
-         <main class="content-voluntarios">
-        <section class="titulo-pagina">
-            <button class="btn-voltar">⬇️</button>
-            <h1>GERENCIAR VOLUNTÁRIOS:</h1>
-        </section>
-
-        <div class="lista-voluntarios">
-            <!-- Voluntário 1 -->
-            <div class="card-voluntario">
-                <div class="avatar"></div>
-                <div class="info-voluntario">
-                    <label>JOÃO ANTÔNIO DOS SANTOS:</label>
-                    <input type="text">
-                    <button class="btn-gerenciar">GERENCIAR</button>
+            <section class="barra">
+                <div class="barra">
+                    <h2>GERENCIAR VOLUNTÁRIOS</h2>
                 </div>
-            </div>
+            </section>
 
-            <!-- Voluntário 2 -->
-            <div class="card-voluntario">
-                <div class="avatar"></div>
-                <div class="info-voluntario">
-                    <label>MARIA SPROCATI:</label>
-                    <input type="text">
-                    <button class="btn-gerenciar">GERENCIAR</button>
+            <section id="voluntariosLista">
+                <h3>VOLUNTÁRIOS:</h3>
+                <div id="img-horta">
+                    <img src="horta.png" alt="horta" class="img-horta" style="width: 25%"; height: auto;>
                 </div>
-            </div>
-        </div>
+                <select id="voluntarios" > 
+                    <option value="joao">João Antônio do Santos</option>
+                    <option value="maria">Maria Sprocatti</option>
+                    <option value="odete">Odete Roitman</option>
+                    <option value="jose">José Carlos Silva</option>
+                    <option value="silvio">Silvio Célio Garnot</option>
+                    <option value="dalva">Dalva Aparecida</option>
+                    </select>
+                </section>
+            
+            <section id="btn-volun">
+                <button>GERENCIAR</button>
+            </section>
     </main>
     </main>
     <footer>

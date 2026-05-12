@@ -13,18 +13,25 @@ function fazerLogin(){
 };
 
 function salvarProduto(){
+
+    
     const planta = {
-        cultura: document.getElementById('cultura').value,
+        cultura: document.getElementById('cultura').value.lowerCase(),
         area: document.getElementById('area').value,
         quantidade: document.getElementById('quantidade').value,
-        data: document.getElementById('data').value,
+        data : document.getElementById('data').value,
+
+    
     }
+    
+
     console.log(planta);
 
     if(!planta.data) {
         alert("Por favor, selecione uma data!");
         return
     }
+
 
     const listaHortas = JSON.parse(localStorage.getItem('minhasHortas')) || [];
     listaHortas.push(planta);
